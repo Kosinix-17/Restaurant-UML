@@ -11,10 +11,14 @@ Class Diagram validé:
 
 Diagramme Séquence:
 
-TakeOrderKitchen
+TakeOrderKitchen:
+
 <img width="460" height="334" alt="image" src="https://github.com/user-attachments/assets/37c5abf4-4078-43e4-a25f-f205ef464bf6" />
 
 Paiement:
+
+<img width="574" height="346" alt="image" src="https://github.com/user-attachments/assets/1e2b8176-ba12-4ac2-963c-6bdb033e5846" />
+
 
 
 
