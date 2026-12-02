@@ -17,8 +17,7 @@ TakeOrderKitchen:
 
 Paiement:
 
-![Uploading image.png…]()
-
+<img width="558" height="320" alt="image" src="https://github.com/user-attachments/assets/2322a9f9-67d0-4388-b2e1-a3ebe067b93d" />
 
 Global View:
 
