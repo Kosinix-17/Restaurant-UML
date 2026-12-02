@@ -19,6 +19,11 @@ Paiement:
 
 <img width="574" height="346" alt="image" src="https://github.com/user-attachments/assets/1e2b8176-ba12-4ac2-963c-6bdb033e5846" />
 
+Global View:
+
+<img width="667" height="423" alt="image" src="https://github.com/user-attachments/assets/f167e567-095c-444d-b685-624eedfbb63f" />
+
+
 
 
 
